@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "335658443067",
+    "project_id": "shilpakalashowcase-afcbc",
+    "storage_bucket": "shilpakalashowcase-afcbc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:335658443067:android:ff7c592f6e4274ca6e171e",
+        "android_client_info": {
+          "package_name": "com.example.shilpakalashowcase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCeWEoEzWx9PzC9zeTv6eYl2wo6_-5DIjc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
